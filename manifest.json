@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Twitter Account Hide",
+  "version": "1.0",
+  "description": "Hide account section on Twitter/X",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://twitter.com/*",
+        "https://x.com/*"
+      ],
+      "js": ["content.js"]
+    }
+  ]
+}
