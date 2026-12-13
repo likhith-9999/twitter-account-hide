@@ -1,6 +1,6 @@
 function hideAccountButton() {
     const accountButton = document.querySelector(
-        '[data-testid="SideNav_AccountSwitcher_Button"]'
+        '[aria-label="Account menu"]'
     );
 
     if (accountButton) {
